@@ -1,0 +1,112 @@
+export const projects = [
+  {
+    slug: 'pulse-ui',
+    title: 'PulseUI — Design System & Cmd+K',
+    category: 'Design Engineering',
+    role: 'Design Engineer',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/pulse-ui',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'Interactive React + Tailwind component playground with a working Cmd+K palette, live token switcher, and copyable code.',
+    metrics: [
+      { label: 'Shortcut', value: 'Cmd+K Palette' },
+      { label: 'Stack', value: 'React + Motion' },
+      { label: 'Focus', value: 'Design Tokens' },
+    ],
+    problem:
+      'Static Figma style guides go stale the moment developers start coding. Teams need a single source of truth where tokens and interactions are testable live.',
+    growthStrategy:
+      'Built an interactive playground where stakeholders and engineers can test accent tokens, spring physics, and copy production-ready React snippets in 1 click.',
+    engineering:
+      'Engineered with React hooks for keyboard listeners (Cmd+K / Esc), Framer Motion layout springs, and dynamic CSS token injection.',
+    stack: ['React', 'Tailwind CSS', 'Framer Motion', 'Design Tokens', 'Figma'],
+  },
+  {
+    slug: 'estatelead',
+    title: 'EstateLead v2 — SaaS & ROI Engine',
+    category: 'Growth & Product System',
+    role: 'Design Engineer & Growth Designer',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/estatelead-v2',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'High-converting SaaS landing system engineered to turn slow real-estate lead response into <60s WhatsApp & audit bookings.',
+    metrics: [
+      { label: 'Core Hook', value: '<60s Response' },
+      { label: 'Stack', value: 'Figma + HTML/CSS/JS' },
+      { label: 'Conversion Path', value: 'Audit + WhatsApp' },
+    ],
+    problem:
+      'Small and mid-sized real estate agencies lose 40%+ of inbound property leads because follow-ups take hours. Generic agency sites bury the value proposition under buzzwords.',
+    growthStrategy:
+      'Structured the page around pain-agitation copy ("Stop Losing Property Deals Due to Slow Response"), a clear <60-second speed-to-lead promise, and dual low-friction CTAs (Book Free System Audit + direct WhatsApp trigger).',
+    engineering:
+      'Designed a modular component system in Figma and hand-coded the responsive layout using semantic HTML5, CSS Grid/Flexbox, and vanilla JavaScript—deployed as a lightweight static build on Netlify with zero framework bloat.',
+    stack: ['Figma', 'HTML5', 'CSS3', 'JavaScript', 'Conversion UX', 'Netlify'],
+  },
+  {
+    slug: 'zepto-teardown',
+    title: 'Zepto Micro-UX & Retention Teardown',
+    category: 'Growth Design Case Study',
+    role: 'Growth Designer',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/zepto-ux',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'Deconstructing 4 subtle micro-UX triggers inside Zepto that drive impulse cart additions and repeat ordering.',
+    metrics: [
+      { label: 'Focus', value: 'Retention & AOV' },
+      { label: 'Triggers', value: '4 Micro-UX Patterns' },
+      { label: 'Format', value: 'Visual Carousel' },
+    ],
+    problem:
+      'Quick-commerce apps compete on 10-minute delivery, which is a logistics commodity. Retaining users without burning cash on endless discounts requires product-led behavioral loops.',
+    growthStrategy:
+      'Analyzed Zepto’s checkout and home feed: (1) Loss-aversion free-delivery progress bar, (2) Zero-search 1-tap reordering, (3) Hyper-local time scarcity, and (4) Conversational push notifications.',
+    engineering:
+      'Designed a 5-slide editorial breakdown and published it as a LinkedIn document carousel to demonstrate product-led growth thinking.',
+    stack: ['Growth UX', 'Behavioral Psychology', 'Figma', 'Product Teardown'],
+  },
+  {
+    slug: 'webmitra',
+    title: 'WebMitra Agency System',
+    category: 'Design System & Frontend',
+    role: 'Product Designer & Frontend',
+    timeline: '2026',
+    liveUrl: 'http://webmitrauiux.netlify.app/',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'Editorial digital agency website built with a reusable component system and multi-breakpoint responsive layout.',
+    metrics: [
+      { label: 'Target', value: '30+ Local SMBs' },
+      { label: 'Architecture', value: 'Component-Based' },
+      { label: 'Deployment', value: 'Netlify CDN' },
+    ],
+    problem:
+      'Local Indian businesses often hesitate to hire digital agencies because agency websites feel cluttered, slow, or overly technical.',
+    growthStrategy:
+      'Positioned the hero around clear social proof ("30+ local businesses served across India") and simplified service tiers for fast decision-making.',
+    engineering:
+      'Built a consistent token-driven UI system in Figma and translated it into responsive, multi-breakpoint frontend code.',
+    stack: ['Figma', 'Design Systems', 'HTML5', 'CSS3', 'JavaScript'],
+  },
+  {
+    slug: 'sweetshop',
+    title: 'Shree Mahalaxmi Sweets',
+    category: 'Local Commerce UX',
+    role: 'UI/UX & Frontend',
+    timeline: '2026',
+    liveUrl: 'https://sweetshopuiux.netlify.app/',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'Mobile-first catalog and direct WhatsApp ordering flow for a heritage local business in Solapur.',
+    metrics: [
+      { label: 'Ordering', value: '1-Tap WhatsApp' },
+      { label: 'Layout', value: 'Mobile-First' },
+      { label: 'Build', value: 'Zero-Dependency' },
+    ],
+    problem:
+      'Traditional local sweet shops lose online orders when forced into complex e-commerce checkouts or high-commission delivery apps.',
+    growthStrategy:
+      'Replaced a multi-step cart with a warm, visual catalog and floating "Order on WhatsApp" CTAs—matching how local customers actually buy.',
+    engineering:
+      'Hand-coded responsive product cards and mobile-first breakpoints deployed on Netlify.',
+    stack: ['Mobile-First UI', 'WhatsApp Funnel', 'HTML5', 'CSS3', 'JavaScript'],
+  },
+];
