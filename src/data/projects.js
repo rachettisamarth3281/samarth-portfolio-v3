@@ -5,7 +5,7 @@ export const projects = [
     category: 'AI Operations & Automation',
     role: 'AI Automation Specialist',
     timeline: 'Dec 2026',
-    liveUrl: '/demos/estatelead-v2',
+    liveUrl: '/demos/ai-triage',
     githubUrl: 'https://github.com/rachettisamarth3281',
     tagline: 'Automated no-code pipeline connecting Gmail, LLM classification, and Notion/WhatsApp to route inbound leads in <60 seconds.',
     metrics: [

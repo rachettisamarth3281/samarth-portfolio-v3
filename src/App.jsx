@@ -5,6 +5,7 @@ import CaseStudy from './pages/CaseStudy';
 import PulseUIDemo from './pages/PulseUIDemo';
 import EstateLeadDemo from './pages/EstateLeadDemo';
 import ZeptoDemo from './pages/ZeptoDemo';
+import AiTriageDemo from './pages/AiTriageDemo';
 
 export default function App() {
   return (
@@ -34,6 +35,7 @@ export default function App() {
             <Route path="/demos/pulse-ui" element={<PulseUIDemo />} />
             <Route path="/demos/estatelead-v2" element={<EstateLeadDemo />} />
             <Route path="/demos/zepto-ux" element={<ZeptoDemo />} />
+            <Route path="/demos/ai-triage" element={<AiTriageDemo />} />
           </Routes>
         </div>
 
