@@ -6,12 +6,12 @@ import ScrambleText from '../components/ScrambleText';
 import { projects } from '../data/projects';
 
 const tickerItems = [
-  'FIGMA DESIGN SYSTEMS',
-  'REACT + TAILWIND',
-  'CONVERSION UX',
-  'FRAMER MOTION',
-  'GROWTH DESIGN',
-  'NETLIFY EDGE',
+  'AI OPERATIONS',
+  'MAKE.COM & N8N',
+  'PROMPT ENGINEERING',
+  'NO-CODE AUTOMATION',
+  'PRODUCT & GROWTH',
+  'FIGMA SYSTEMS',
 ];
 
 export default function Home() {
@@ -34,17 +34,17 @@ export default function Home() {
           className="border-b border-white/15 p-6 sm:p-12 lg:col-span-8 lg:border-b-0 lg:border-r"
         >
           <div className="font-mono text-xs uppercase tracking-[0.2em] text-[#FF3B30]">
-            [00] <ScrambleText text="DESIGN ENGINEER & GROWTH DESIGNER" />
+            [00] <ScrambleText text="AI OPERATIONS & AUTOMATION SPECIALIST" />
           </div>
           <h1 className="mt-6 text-5xl font-black uppercase leading-[0.95] tracking-tighter text-white sm:text-7xl">
-            <ScrambleText text="DESIGN." /><br />
-            <ScrambleText text="CODE." /><br />
-            <ScrambleText text="CONVERT" /><span className="text-[#FF3B30]">.</span>
+            <ScrambleText text="AUTOMATE." /><br />
+            <ScrambleText text="OPTIMIZE." /><br />
+            <ScrambleText text="SCALE" /><span className="text-[#FF3B30]">.</span>
           </h1>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-zinc-400">
-            Samarth Rachetti — Computer Engineering student &amp; UI/UX designer building{' '}
-            <span className="text-white">Figma systems</span> and{' '}
-            <span className="text-white">React + Tailwind</span> interfaces engineered for conversion.
+            Samarth Rachetti — Computer Engineering student &amp; Product Designer building{' '}
+            <span className="text-white">no-code AI workflows</span> (Make.com, n8n, Zapier) and{' '}
+            <span className="text-white">conversion-focused product systems</span>.
           </p>
         </motion.div>
 
@@ -61,7 +61,7 @@ export default function Home() {
             </div>
             <div className="border-b border-white/10 pb-3">
               <div className="text-zinc-500">STACK</div>
-              <div className="mt-1 text-white">FIGMA / REACT / TAILWIND / JS</div>
+              <div className="mt-1 text-white">MAKE / N8N / FIGMA / AI OPS</div>
             </div>
             <div>
               <div className="text-zinc-500">STATUS</div>

@@ -1,5 +1,27 @@
 export const projects = [
   {
+    slug: 'ai-lead-triage',
+    title: 'AI Lead-Routing & Email Triage Workflow',
+    category: 'AI Operations & Automation',
+    role: 'AI Automation Specialist',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/estatelead-v2',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'Automated no-code pipeline connecting Gmail, LLM classification, and Notion/WhatsApp to route inbound leads in <60 seconds.',
+    metrics: [
+      { label: 'Tools', value: 'Make.com / n8n' },
+      { label: 'Response', value: '<60s Automated' },
+      { label: 'Manual Work', value: '-85% Reduced' },
+    ],
+    problem:
+      'Operations and sales teams waste hours manually reading inbound emails, classifying lead intent, and copying data into spreadsheets or CRMs.',
+    growthStrategy:
+      'Designed an automated triage workflow: Inbound Email -> LLM Intent Classifier (JSON output) -> Instant Notion CRM log + WhatsApp/Slack alert for high-priority leads.',
+    engineering:
+      'Built using visual workflow nodes, structured prompt templates with strict JSON output schemas, and webhook triggers.',
+    stack: ['Make.com', 'n8n', 'Prompt Engineering', 'JSON', 'Webhooks'],
+  },
+  {
     slug: 'pulse-ui',
     title: 'PulseUI — Design System & Cmd+K',
     category: 'Design Engineering',
