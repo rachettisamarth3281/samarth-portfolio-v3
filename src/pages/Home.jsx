@@ -110,7 +110,7 @@ export default function Home() {
       <section id="work" className="border-b border-white/15">
         <div className="border-b border-white/15 px-6 py-4 sm:px-10 flex items-center justify-between">
           <span className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400">[01] Selected Work</span>
-          <span className="font-mono text-xs text-zinc-500">04 PROJECTS</span>
+          <span className="font-mono text-xs text-zinc-500">06 PROJECTS</span>
         </div>
 
         <div className="grid md:grid-cols-2">
