@@ -93,7 +93,7 @@ export const projects = [
     category: 'Design System & Frontend',
     role: 'Product Designer & Frontend',
     timeline: '2026',
-    liveUrl: 'http://webmitrauiux.netlify.app/',
+    liveUrl: 'https://webmitrauiux.netlify.app/',
     githubUrl: 'https://github.com/rachettisamarth3281',
     tagline: 'Editorial digital agency website built with a reusable component system and multi-breakpoint responsive layout.',
     metrics: [
@@ -110,25 +110,25 @@ export const projects = [
     stack: ['Figma', 'Design Systems', 'HTML5', 'CSS3', 'JavaScript'],
   },
   {
-    slug: 'sweetshop',
-    title: 'Shree Mahalaxmi Sweets',
-    category: 'Local Commerce UX',
-    role: 'UI/UX & Frontend',
-    timeline: '2026',
-    liveUrl: 'https://sweetshopuiux.netlify.app/',
+    slug: 'sprint-board',
+    title: 'Sprint Board — Design Engineering',
+    category: 'Design Engineering',
+    role: 'Design Engineer',
+    timeline: 'Dec 2026',
+    liveUrl: 'https://samarth-portfolio-v3.netlify.app/',
     githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Mobile-first catalog and direct WhatsApp ordering flow for a heritage local business in Solapur.',
+    tagline: 'Swiss-grid interactive Kanban board built from scratch with accessible modal focus management, aria-live announcements, and localStorage persistence.',
     metrics: [
-      { label: 'Ordering', value: '1-Tap WhatsApp' },
-      { label: 'Layout', value: 'Mobile-First' },
-      { label: 'Build', value: 'Zero-Dependency' },
+      { label: 'Concepts', value: '20 / 20 Built' },
+      { label: 'Accessibility', value: 'ARIA + Keyboard' },
+      { label: 'Persistence', value: 'localStorage' },
     ],
     problem:
-      'Traditional local sweet shops lose online orders when forced into complex e-commerce checkouts or high-commission delivery apps.',
+      'Most beginner task boards ignore keyboard navigation, screen-reader feedback, empty states, and reduced-motion preferences.',
     growthStrategy:
-      'Replaced a multi-step cart with a warm, visual catalog and floating "Order on WhatsApp" CTAs—matching how local customers actually buy.',
+      'Designed with a tactile Swiss-grid aesthetic (hard offset shadows, color-coded columns, and priority stripes) to stand out from generic SaaS templates.',
     engineering:
-      'Hand-coded responsive product cards and mobile-first breakpoints deployed on Netlify.',
-    stack: ['Mobile-First UI', 'WhatsApp Funnel', 'HTML5', 'CSS3', 'JavaScript'],
+      'Implemented CSS Design Tokens, fluid clamp() typography, Container Queries, accessible Esc/focus-return modal, and prefers-reduced-motion support.',
+    stack: ['HTML5', 'CSS Grid', 'Design Tokens', 'JavaScript', 'ARIA / A11y'],
   },
 ];
