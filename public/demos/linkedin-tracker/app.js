@@ -1,13 +1,18 @@
-const APPLICATIONS = [
+const STORAGE_KEY = "app_pulse_v1";
+
+const DEFAULT_APPS = [
   { id: 1, role: "AI Automation Specialist Intern", company: "UpTalkk", daysAgo: 2, status: "interview", resume: "Resume_AI_Ops_v3.pdf", nextStep: "Assessment submitted · Reply due in 48h" },
-  { id: 2, role: "Design Engineer Intern", company: "PixelCraft Labs", daysAgo: 5, status: "viewed", resume: "Resume_DesignEng_v2.pdf", nextStep: "Recruiter viewed profile 1 day ago" },
+  { id: 2, role: "Relationship Manager (PO)", company: "ICICI Bank", daysAgo: 3, status: "interview", resume: "ICICI_Resume.doc", nextStep: "Aptitude test dates pending" },
   { id: 3, role: "Product & Growth Intern", company: "AeroLeads", daysAgo: 16, status: "ghosted", resume: "Resume_Growth_v1.pdf", nextStep: "No response in 16 days · Follow-up recommended" },
-  { id: 4, role: "UI/UX Design Intern", company: "Testline", daysAgo: 1, status: "applied", resume: "Resume_UIUX_v4.pdf", nextStep: "Application delivered · Avg response: 5 days" },
-  { id: 5, role: "No-Code Automation Intern", company: "FlowStack", daysAgo: 19, status: "ghosted", resume: "Resume_AI_Ops_v3.pdf", nextStep: "No response in 19 days · Send 1-click nudge" },
 ];
 
+let APPLICATIONS = JSON.parse(localStorage.getItem(STORAGE_KEY)) || DEFAULT_APPS;
 let filter = "all";
 let query = "";
+
+function saveApps() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(APPLICATIONS));
+}
 
 function renderStats() {
   const total = APPLICATIONS.length;
@@ -40,14 +45,38 @@ function renderList() {
         <div class="timeline">STATUS: ${a.status.toUpperCase()} — ${a.nextStep}</div>
       </div>
       <div class="actions">
+        <select class="btn" onchange="updateStatus(${a.id}, this.value)" aria-label="Change status">
+          <option value="applied" ${a.status === 'applied' ? 'selected' : ''}>Applied</option>
+          <option value="viewed" ${a.status === 'viewed' ? 'selected' : ''}>Viewed</option>
+          <option value="interview" ${a.status === 'interview' ? 'selected' : ''}>Interview</option>
+          <option value="ghosted" ${a.status === 'ghosted' ? 'selected' : ''}>Ghosted</option>
+        </select>
         ${a.status === "ghosted"
           ? `<button class="btn btn-primary" onclick="copyFollowUp('${a.company}', '${a.role}', this)">Copy Follow-Up DM</button>`
-          : `<button class="btn" onclick="alert('Resume sent: ${a.resume}')">View Sent CV</button>`
+          : ``
         }
+        <button class="btn" onclick="deleteApp(${a.id})" title="Delete">✕</button>
       </div>
     </article>
   `).join("");
 }
+
+window.updateStatus = (id, newStatus) => {
+  const app = APPLICATIONS.find(a => a.id === id);
+  if (app) {
+    app.status = newStatus;
+    saveApps();
+    renderStats();
+    renderList();
+  }
+};
+
+window.deleteApp = (id) => {
+  APPLICATIONS = APPLICATIONS.filter(a => a.id !== id);
+  saveApps();
+  renderStats();
+  renderList();
+};
 
 window.copyFollowUp = (company, role, btn) => {
   const msg = `Hi! I applied for the ${role} role at ${company} recently and wanted to briefly follow up. I've built live Make.com & Design Engineering projects and would love to contribute.`;
@@ -56,6 +85,25 @@ window.copyFollowUp = (company, role, btn) => {
   document.getElementById("liveRegion").textContent = `Copied follow-up message for ${company}`;
   setTimeout(() => { btn.textContent = "Copy Follow-Up DM"; }, 2000);
 };
+
+document.getElementById("addAppBtn").addEventListener("click", () => {
+  const role = prompt("Role title (e.g. Design Engineer Intern):");
+  if (!role || !role.trim()) return;
+  const company = prompt("Company name:") || "Company";
+  const resume = prompt("Resume file sent (e.g. Resume_v3.pdf):") || "Resume.pdf";
+  APPLICATIONS.unshift({
+    id: Date.now(),
+    role: role.trim(),
+    company: company.trim(),
+    daysAgo: 0,
+    status: "applied",
+    resume: resume.trim(),
+    nextStep: "Just applied · Track response"
+  });
+  saveApps();
+  renderStats();
+  renderList();
+});
 
 document.getElementById("filterPills").addEventListener("click", (e) => {
   if (!e.target.classList.contains("pill")) return;
