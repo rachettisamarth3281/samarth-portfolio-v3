@@ -6,12 +6,12 @@ import ScrambleText from '../components/ScrambleText';
 import { projects } from '../data/projects';
 
 const tickerItems = [
-  'AI OPERATIONS',
-  'MAKE.COM & N8N',
-  'PROMPT ENGINEERING',
-  'NO-CODE AUTOMATION',
-  'PRODUCT & GROWTH',
+  'DESIGN ENGINEERING',
+  'INTERACTIVE PROTOTYPES',
   'FIGMA SYSTEMS',
+  'CSS GRID & MOTION',
+  'ACCESSIBILITY (ARIA)',
+  '2-SIDED STATE',
 ];
 
 export default function Home() {
