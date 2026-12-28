@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CinePick — Design Engineer Seat Picker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <span class="tag">DESIGN ENGINEERING · 8 STATES + CONFLICT EDGE CASE</span>
+      <h1>CinePick Seat Picker</h1>
+      <p class="sub">3 price tiers, 6-seat cap, keyboard accessible, and checkout conflict recovery.</p>
+    </div>
+    <button id="resetBtn" class="btn">Reset</button>
+  </header>
+
+  <main class="container">
+    <div class="screen-bar">SCREEN THIS WAY</div>
+
+    <div id="seatGrid" class="seat-grid" role="grid" aria-label="Cinema seats"></div>
+
+    <div class="legend">
+      <span><i class="dot free"></i> Free</span>
+      <span><i class="dot selected"></i> Yours</span>
+      <span><i class="dot sold"></i> Sold</span>
+      <span><i class="dot conflict"></i> Conflict</span>
+    </div>
+
+    <div id="alertBox" class="alert" hidden aria-live="assertive"></div>
+
+    <footer class="checkout-bar">
+      <div>
+        <div id="selectedText" class="mono">0 SEATS SELECTED</div>
+        <div id="totalText" class="total">₹0</div>
+      </div>
+      <div class="actions">
+        <button id="conflictBtn" class="btn btn-warn" disabled>Simulate Conflict</button>
+        <button id="payBtn" class="btn btn-primary" disabled>Pay (Simulated)</button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
