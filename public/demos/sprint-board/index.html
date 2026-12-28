@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprint Board — Design Engineering</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="toolbar">
+    <div>
+      <h1>Sprint board</h1>
+      <p class="subtitle">20 Design Engineering concepts in one product</p>
+    </div>
+    <div class="toolbar-actions">
+      <input id="searchInput" type="search" placeholder="Search tasks..." aria-label="Search tasks" class="search-input" />
+      <button id="filterBtn" class="btn btn-secondary">Filter: ALL</button>
+      <button id="addTaskBtn" class="btn btn-primary">+ Add task</button>
+    </div>
+  </header>
+
+  <main class="board">
+    <section class="column" data-status="todo">
+      <div class="column-header">
+        <h2 class="column-title">TO DO</h2>
+        <span id="todo-count" class="count-badge">0</span>
+      </div>
+      <div id="todo-list"></div>
+    </section>
+
+    <section class="column" data-status="doing">
+      <div class="column-header">
+        <h2 class="column-title">DOING</h2>
+        <span id="doing-count" class="count-badge">0</span>
+      </div>
+      <div id="doing-list"></div>
+    </section>
+
+    <section class="column" data-status="done">
+      <div class="column-header">
+        <h2 class="column-title">DONE</h2>
+        <span id="done-count" class="count-badge">0</span>
+      </div>
+      <div id="done-list"></div>
+    </section>
+  </main>
+
+  <!-- Accessible Add Task Modal -->
+  <div id="taskModal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Add new task</h2>
+      <form id="taskForm">
+        <label for="taskTitle">Title *</label>
+        <input id="taskTitle" type="text" required placeholder="e.g. Audit contrast ratios" />
+
+        <label for="taskDesc">Description</label>
+        <textarea id="taskDesc" rows="2" placeholder="Optional details..."></textarea>
+
+        <label for="taskPriority">Priority</label>
+        <select id="taskPriority">
+          <option value="med">Medium</option>
+          <option value="high">High</option>
+          <option value="low">Low</option>
+        </select>
+
+        <div class="modal-actions">
+          <button type="button" id="cancelModalBtn" class="btn btn-secondary">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create task</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="live-status" aria-live="polite" class="sr-only"></div>
+  <script src="app.js"></script>
+</body>
+</html>
