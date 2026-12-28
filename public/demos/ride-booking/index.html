@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideLink — 2-Sided Rider &amp; Driver Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <span class="tag">2-SIDED PROTOTYPE · SHARED LIVE STATE</span>
+      <h1>RideLink (Rider + Driver)</h1>
+      <p class="sub">Role-play both sides. Test cancel fees, driver arrival, and edge cases.</p>
+    </div>
+    <div class="top-actions">
+      <button id="conflictBtn" class="btn btn-warn">Simulate Driver Cancel</button>
+      <button id="resetBtn" class="btn">Reset Demo</button>
+    </div>
+  </header>
+
+  <main class="split-grid">
+    <!-- LEFT: RIDER SCREEN -->
+    <section class="pane">
+      <div class="pane-head">
+        <span class="badge rider">RIDER APP</span>
+        <span id="riderState" class="mono">IDLE</span>
+      </div>
+      <div id="riderBody" class="pane-body"></div>
+    </section>
+
+    <!-- RIGHT: DRIVER SCREEN -->
+    <section class="pane pane-dark">
+      <div class="pane-head">
+        <span class="badge driver">DRIVER APP</span>
+        <span id="driverState" class="mono" style="color:#9ca3af">IDLE</span>
+      </div>
+      <div id="driverBody" class="pane-body"></div>
+    </section>
+  </main>
+
+  <div id="liveRegion" aria-live="polite" class="sr-only"></div>
+  <script src="app.js"></script>
+</body>
+</html>
