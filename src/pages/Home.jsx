@@ -42,7 +42,7 @@ export default function Home() {
             <ScrambleText text="SCALE" /><span className="text-[#FF3B30]">.</span>
           </h1>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-zinc-400">
-            Samarth Rachetti — Computer Engineering student &amp; Design Engineer building{' '}
+            Samarth Rachetti, Computer Engineering student &amp; Design Engineer building{' '}
             <span className="text-white">interactive prototypes</span> and{' '}
             <span className="text-white">accessible product systems</span> in Figma, CSS &amp; JavaScript.
           </p>
