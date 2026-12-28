@@ -1,68 +1,68 @@
 export const projects = [
   {
-    slug: 'ai-lead-triage',
-    title: 'AI Lead-Routing & Email Triage Workflow',
-    category: 'AI Operations & Automation',
-    role: 'AI Automation Specialist',
+    slug: 'ride-booking',
+    title: 'RideLink — 2-Sided Ride Booking',
+    category: 'Product & Design Engineering',
+    role: 'Design Engineer',
     timeline: 'Dec 2026',
-    liveUrl: '/demos/ai-triage',
+    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/ride-booking/',
     githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Automated no-code pipeline connecting Gmail, LLM classification, and Notion/WhatsApp to route inbound leads in <60 seconds.',
+    tagline: 'Two connected screens (Rider + Driver) sharing one live state with timing-based cancel rules, preset messaging, and driver-cancel recovery.',
     metrics: [
-      { label: 'Tools', value: 'Make.com / n8n' },
-      { label: 'Response', value: '<60s Automated' },
-      { label: 'Manual Work', value: '-85% Reduced' },
+      { label: 'Architecture', value: '2-Sided Live State' },
+      { label: 'Rules', value: 'Dynamic Cancel Fee' },
+      { label: 'Edge Cases', value: 'Driver Cancel Re-Match' },
     ],
     problem:
-      'Operations and sales teams waste hours manually reading inbound emails, classifying lead intent, and copying data into spreadsheets or CRMs.',
+      'Static ride-booking mockups only show the happy path and ignore how rider and driver actions affect each other in real time.',
     growthStrategy:
-      'Designed an automated triage workflow: Inbound Email -> LLM Intent Classifier (JSON output) -> Instant Notion CRM log + WhatsApp/Slack alert for high-priority leads.',
+      'Designed explicit timing rules: free cancellation before driver acceptance, ₹25 simulated fee after acceptance, and instant re-matching if a driver cancels.',
     engineering:
-      'Built using visual workflow nodes, structured prompt templates with strict JSON output schemas, and webhook triggers.',
-    stack: ['Make.com', 'n8n', 'Prompt Engineering', 'JSON', 'Webhooks'],
+      'Built a shared-state split-screen prototype in vanilla JS with live ARIA announcements, Swiss-grid UI, and a 1-click Reset Demo control.',
+    stack: ['Product Thinking', 'HTML5', 'CSS Grid', 'JavaScript', 'ARIA / A11y'],
+  },
+  {
+    slug: 'seat-picker',
+    title: 'CinePick — BookMyShow Seat Picker',
+    category: 'Design Engineering',
+    role: 'Design Engineer',
+    timeline: 'Dec 2026',
+    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/seat-picker/',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline: 'Interactive 3-tier seat map implementing all 8 UI states, 6-seat cap validation, keyboard navigation, and checkout conflict recovery.',
+    metrics: [
+      { label: 'UI States', value: '8 / 8 Handled' },
+      { label: 'Edge Case', value: 'Seat Conflict Recovery' },
+      { label: 'Accessibility', value: 'Keyboard + ARIA' },
+    ],
+    problem:
+      'Most seat-picker demos break when a seat is booked by another user mid-checkout or lack keyboard focus and limit feedback.',
+    growthStrategy:
+      'Added a "Simulate Conflict" button that marks a selected seat as sold and immediately suggests an available seat in the same price tier.',
+    engineering:
+      'Engineered with semantic grid buttons, :focus-visible rings, aria-live="assertive" conflict alerts, and live price calculation.',
+    stack: ['HTML5', 'CSS Grid', 'JavaScript', 'State Machines', 'A11y'],
   },
   {
     slug: 'linkedin-tracker',
-    title: 'Application Pulse — LinkedIn Tracker',
+    title: 'Application Pulse — 2-Sided LinkedIn Tracker',
     category: 'Product & Design Engineering',
     role: 'Product Designer & Engineer',
     timeline: 'Dec 2026',
     liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/linkedin-tracker/',
     githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Redesigning LinkedIn job tracking to eliminate the application black hole with ghosting detection, resume versioning, and 1-click follow-ups.',
+    tagline: 'Two-sided Applicant + Recruiter ATS prototype eliminating the job application black hole with withdraw locking and 1-click follow-ups.',
     metrics: [
       { label: 'Pain Point', value: '80+ Apps Untracked' },
-      { label: 'Action', value: '1-Click Follow-Up' },
-      { label: 'Build', value: 'Interactive Prototype' },
+      { label: 'Rule', value: 'Withdraw Locks on Review' },
+      { label: 'Action', value: '1-Click Follow-Up DM' },
     ],
     problem:
       'Applicants applying to 80+ roles on LinkedIn lose track of which resume they sent, whether a recruiter viewed it, and when to follow up.',
     growthStrategy:
-      'Built a status pipeline (Applied -> Viewed -> Interview -> Ghosted 14d+) with a 1-click "Copy Follow-Up DM" button to turn passive waiting into active outreach.',
+      'Connected Applicant and Recruiter views: applicants can withdraw only before review, and ghosted (14d+) roles surface a 1-click Follow-Up DM.',
     engineering:
-      'Engineered an accessible Swiss-grid interactive prototype with live search, status filtering, clipboard integration, and aria-live feedback.',
-    stack: ['Product Design', 'HTML5', 'CSS Grid', 'JavaScript', 'ARIA / A11y'],
-  },
-  {
-    slug: 'sprint-board',
-    title: 'Sprint Board — Design Engineering',
-    category: 'Design Engineering',
-    role: 'Design Engineer',
-    timeline: 'Dec 2026',
-    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/sprint-board/',
-    githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Swiss-grid interactive Kanban board built from scratch with accessible modal focus management, aria-live announcements, and localStorage persistence.',
-    metrics: [
-      { label: 'Concepts', value: '20 / 20 Built' },
-      { label: 'Accessibility', value: 'ARIA + Keyboard' },
-      { label: 'Persistence', value: 'localStorage' },
-    ],
-    problem:
-      'Most beginner task boards ignore keyboard navigation, screen-reader feedback, empty states, and reduced-motion preferences.',
-    growthStrategy:
-      'Designed with a tactile Swiss-grid aesthetic (hard offset shadows, color-coded columns, and priority stripes) to stand out from generic SaaS templates.',
-    engineering:
-      'Implemented CSS Design Tokens, fluid clamp() typography, Container Queries, accessible Esc/focus-return modal, and prefers-reduced-motion support.',
-    stack: ['HTML5', 'CSS Grid', 'Design Tokens', 'JavaScript', 'ARIA / A11y'],
+      'Built with localStorage persistence, live search/filtering, clipboard API integration, and aria-live status feedback.',
+    stack: ['Product Design', 'HTML5', 'CSS Grid', 'JavaScript', 'localStorage'],
   },
 ];
