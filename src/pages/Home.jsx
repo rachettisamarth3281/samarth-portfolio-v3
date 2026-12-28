@@ -37,9 +37,9 @@ export default function Home() {
             [00] <ScrambleText text="DESIGN ENGINEER · PRODUCT & FRONTEND" />
           </div>
           <h1 className="mt-6 text-5xl font-black uppercase leading-[0.95] tracking-tighter text-white sm:text-7xl">
-            <ScrambleText text="AUTOMATE." /><br />
-            <ScrambleText text="OPTIMIZE." /><br />
-            <ScrambleText text="SCALE" /><span className="text-[#FF3B30]">.</span>
+            <ScrambleText text="DESIGN." /><br />
+            <ScrambleText text="BUILD." /><br />
+            <ScrambleText text="SHIP" /><span className="text-[#FF3B30]">.</span>
           </h1>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-zinc-400">
             Samarth Rachetti, Computer Engineering student &amp; Design Engineer building{' '}
