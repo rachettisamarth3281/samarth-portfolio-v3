@@ -93,7 +93,7 @@ export const projects = [
     category: 'Product & Design Engineering',
     role: 'Product Designer & Engineer',
     timeline: 'Dec 2026',
-    liveUrl: 'https://samarth-portfolio-v3.netlify.app/',
+    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/linkedin-tracker/',
     githubUrl: 'https://github.com/rachettisamarth3281',
     tagline: 'Redesigning LinkedIn job tracking to eliminate the application black hole with ghosting detection, resume versioning, and 1-click follow-ups.',
     metrics: [
@@ -115,7 +115,7 @@ export const projects = [
     category: 'Design Engineering',
     role: 'Design Engineer',
     timeline: 'Dec 2026',
-    liveUrl: 'https://samarth-portfolio-v3.netlify.app/',
+    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/sprint-board/',
     githubUrl: 'https://github.com/rachettisamarth3281',
     tagline: 'Swiss-grid interactive Kanban board built from scratch with accessible modal focus management, aria-live announcements, and localStorage persistence.',
     metrics: [
