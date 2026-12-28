@@ -34,7 +34,7 @@ export default function Home() {
           className="border-b border-white/15 p-6 sm:p-12 lg:col-span-8 lg:border-b-0 lg:border-r"
         >
           <div className="font-mono text-xs uppercase tracking-[0.2em] text-[#FF3B30]">
-            [00] <ScrambleText text="AI OPERATIONS & AUTOMATION SPECIALIST" />
+            [00] <ScrambleText text="DESIGN ENGINEER · PRODUCT & FRONTEND" />
           </div>
           <h1 className="mt-6 text-5xl font-black uppercase leading-[0.95] tracking-tighter text-white sm:text-7xl">
             <ScrambleText text="AUTOMATE." /><br />
