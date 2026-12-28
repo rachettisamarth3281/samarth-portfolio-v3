@@ -3,32 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LinkedIn Application Tracker — Case Study Prototype</title>
+  <title>Application Pulse — 2-Sided LinkedIn Prototype</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="topbar">
     <div>
-      <span class="tag">CASE STUDY PROTOTYPE · LINKEDIN REDESIGN</span>
+      <span class="tag">2-SIDED PROTOTYPE · SHARED LIVE STATE</span>
       <h1>Application Pulse</h1>
-      <p class="sub">Stop applying into a black hole. Track status, ghosting risk, and follow-ups.</p>
+      <p class="sub">Applicant &amp; Recruiter screens connected in real time. Role-play both sides.</p>
     </div>
-    <div class="stats" id="statsBar"></div>
-    <button id="addAppBtn" class="btn btn-primary">+ Log Application</button>
+    <div class="top-actions">
+      <button id="addAppBtn" class="btn btn-primary">+ Log Application</button>
+      <button id="resetBtn" class="btn">Reset Demo</button>
+    </div>
   </header>
 
-  <section class="controls">
-    <input id="searchBox" type="search" placeholder="Search role or company..." aria-label="Search applications" />
-    <div class="pills" id="filterPills">
-      <button class="pill active" data-filter="all">All</button>
-      <button class="pill" data-filter="applied">Applied</button>
-      <button class="pill" data-filter="viewed">Viewed</button>
-      <button class="pill" data-filter="interview">Interview</button>
-      <button class="pill" data-filter="ghosted">Ghosted (14d+)</button>
-    </div>
-  </section>
+  <main class="split-grid">
+    <!-- LEFT: APPLICANT SCREEN -->
+    <section class="pane">
+      <div class="pane-head">
+        <span class="role-badge applicant">APPLICANT VIEW</span>
+        <span id="statsText" class="mono"></span>
+      </div>
+      <div id="applicantList" class="app-list"></div>
+    </section>
 
-  <main id="appList" class="app-list"></main>
+    <!-- RIGHT: RECRUITER SCREEN -->
+    <section class="pane pane-dark">
+      <div class="pane-head">
+        <span class="role-badge recruiter">RECRUITER ATS VIEW</span>
+        <span class="mono" style="color:#9ca3af">Shared State</span>
+      </div>
+      <div id="recruiterList" class="app-list"></div>
+    </section>
+  </main>
 
   <div id="liveRegion" aria-live="polite" class="sr-only"></div>
   <script src="app.js"></script>
