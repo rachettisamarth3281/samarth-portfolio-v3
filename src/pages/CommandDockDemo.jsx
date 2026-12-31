@@ -17,7 +17,7 @@ const INITIAL_ITEMS = [
   {
     id: '1',
     key: '1',
-    title: 'Design System — Token Architecture & Contrast Audit',
+    title: 'Design System: Token Architecture & Contrast Audit',
     tag: 'SYSTEMS',
     pinned: true,
     archived: false,
@@ -25,7 +25,7 @@ const INITIAL_ITEMS = [
   {
     id: '2',
     key: '2',
-    title: 'Billing Flow — Optimistic Seat Mutation & Rollback',
+    title: 'Billing Flow: Optimistic Seat Mutation & Rollback',
     tag: 'PRODUCT',
     pinned: false,
     archived: false,
@@ -33,7 +33,7 @@ const INITIAL_ITEMS = [
   {
     id: '3',
     key: '3',
-    title: 'Command Palette — Zero-Latency Keyboard Navigation',
+    title: 'Command Palette: Zero-Latency Keyboard Navigation',
     tag: 'A11Y',
     pinned: false,
     archived: false,
@@ -41,7 +41,7 @@ const INITIAL_ITEMS = [
   {
     id: '4',
     key: '4',
-    title: 'Motion Spec — 300ms Hold Threshold & Reduced Motion',
+    title: 'Motion Spec: 300ms Hold Threshold & Reduced Motion',
     tag: 'MOTION',
     pinned: false,
     archived: false,
@@ -49,7 +49,7 @@ const INITIAL_ITEMS = [
   {
     id: '5',
     key: '5',
-    title: 'API Rate Limiter — Streaming Skeleton to Interactive Canvas',
+    title: 'API Rate Limiter: Streaming Skeleton to Interactive Canvas',
     tag: 'AI UI',
     pinned: false,
     archived: false,
@@ -139,7 +139,7 @@ export default function CommandDockDemo() {
     if (simulateFailure) {
       setTimeout(() => {
         setItems(prev);
-        showToast('error', 'Network error — rolled back pin state');
+        showToast('error', 'Network error: rolled back pin state');
       }, 450);
     } else {
       showToast('ok', 'Updated optimistically');
@@ -155,7 +155,7 @@ export default function CommandDockDemo() {
     if (simulateFailure) {
       setTimeout(() => {
         setItems(prev);
-        showToast('error', '500 Error — restored archived item');
+        showToast('error', '500 Error: restored archived item');
       }, 450);
     } else {
       showToast('ok', 'Archived with 0ms latency');
