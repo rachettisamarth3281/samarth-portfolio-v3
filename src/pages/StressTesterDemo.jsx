@@ -257,7 +257,7 @@ export default function StressTesterDemo() {
                 <ShieldAlert className="h-5 w-5 shrink-0 text-[#FF3B30] mt-0.5" />
                 <div>
                   <div className="font-mono text-xs font-bold uppercase text-white">
-                    500 Internal Server Error — Failed to load workspace seats
+                    500 Internal Server Error: Failed to load workspace seats
                   </div>
                   <p className="mt-1 text-xs text-zinc-300">
                     Upstream billing service timed out after 3000ms. Your existing seats are safe.
