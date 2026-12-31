@@ -1,46 +1,48 @@
 export const projects = [
   {
-    slug: 'ride-booking',
-    title: 'RideLink — 2-Sided Ride Booking',
-    category: 'Product & Design Engineering',
-    role: 'Design Engineer',
-    timeline: 'Dec 2026',
-    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/ride-booking/',
-    githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Two connected screens (Rider + Driver) sharing one live state with timing-based cancel rules, preset messaging, and driver-cancel recovery.',
-    metrics: [
-      { label: 'Architecture', value: '2-Sided Live State' },
-      { label: 'Rules', value: 'Dynamic Cancel Fee' },
-      { label: 'Edge Cases', value: 'Driver Cancel Re-Match' },
-    ],
-    problem:
-      'Static ride-booking mockups only show the happy path and ignore how rider and driver actions affect each other in real time.',
-    growthStrategy:
-      'Designed explicit timing rules: free cancellation before driver acceptance, ₹25 simulated fee after acceptance, and instant re-matching if a driver cancels.',
-    engineering:
-      'Built a shared-state split-screen prototype in vanilla JS with live ARIA announcements, Swiss-grid UI, and a 1-click Reset Demo control.',
-    stack: ['Product Thinking', 'HTML5', 'CSS Grid', 'JavaScript', 'ARIA / A11y'],
-  },
-  {
-    slug: 'seat-picker',
-    title: 'CinePick — BookMyShow Seat Picker',
+    slug: 'stress-tester',
+    title: 'Worst-Case Stress Tester — SaaS Billing & Seat Flow',
     category: 'Design Engineering',
     role: 'Design Engineer',
     timeline: 'Dec 2026',
-    liveUrl: 'https://samarth-portfolio-v3.netlify.app/demos/seat-picker/',
+    liveUrl: '/demos/stress-tester',
     githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Interactive 3-tier seat map implementing all 8 UI states, 6-seat cap validation, keyboard navigation, and checkout conflict recovery.',
+    tagline:
+      '1-click stress-testable SaaS billing & seat UI proving CLS=0 skeleton parity, 80-char overflow containment, Slow 3G loading, empty states, and 500 error recovery.',
     metrics: [
-      { label: 'UI States', value: '8 / 8 Handled' },
-      { label: 'Edge Case', value: 'Seat Conflict Recovery' },
-      { label: 'Accessibility', value: 'Keyboard + ARIA' },
+      { label: 'Layout Shift', value: 'CLS = 0.000' },
+      { label: 'Edge Cases', value: '5 / 5 Stress Modes' },
+      { label: 'Containment', value: 'min-w-0 Truncation' },
     ],
     problem:
-      'Most seat-picker demos break when a seat is booked by another user mid-checkout or lack keyboard focus and limit feedback.',
+      'Most frontend & AI-generated UIs only demo the happy path and break on 80-character unbroken names, slow networks, empty states, or 500 API errors.',
     growthStrategy:
-      'Added a "Simulate Conflict" button that marks a selected seat as sold and immediately suggests an available seat in the same price tier.',
+      'Built an embedded 1-click Stress Test Bar at the top of the flow so reviewers can immediately verify Happy Path, Overflow, Slow 3G, Empty State, and 500 Error + Retry.',
     engineering:
-      'Engineered with semantic grid buttons, :focus-visible rings, aria-live="assertive" conflict alerts, and live price calculation.',
-    stack: ['HTML5', 'CSS Grid', 'JavaScript', 'State Machines', 'A11y'],
+      'Engineered in React + Framer Motion with exact 64px skeleton row parity (CLS=0), CSS Flex/Grid min-w-0 truncation, tabular-nums billing math, and an inline 3-fix Engineering Spec drawer.',
+    stack: ['React', 'Framer Motion', 'Tailwind CSS', 'CLS=0', 'Error Recovery'],
+  },
+  {
+    slug: 'command-dock',
+    title: 'CommandDock — Keyboard-First Workspace & Hold ⌘',
+    category: 'Design Engineering',
+    role: 'Design Engineer',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/command-dock',
+    githubUrl: 'https://github.com/rachettisamarth3281',
+    tagline:
+      'Keyboard-first command dock featuring a 300ms Hold-⌘ shortcut overlay, 0ms instant key execution, and optimistic Pin/Archive mutations with automatic failure rollback.',
+    metrics: [
+      { label: 'Hold Threshold', value: '300ms Anti-Flicker' },
+      { label: 'Key Execution', value: '0ms Instant' },
+      { label: 'Mutations', value: 'Optimistic + Rollback' },
+    ],
+    problem:
+      'Generic UI kits rely on mouse-only clicking, flicker on quick ⌘C/⌘V presses, or animate keyboard shortcuts—making power-user workflows feel sluggish.',
+    growthStrategy:
+      'Designed a 300ms Hold-⌘/Alt threshold to reveal ⌘1–⌘6 badges without flicker, paired with 0ms instant switching and a Simulate Failure toggle to prove rollback resilience.',
+    engineering:
+      'Built in React + Framer Motion with global keyboard listeners, / and ⌘K search focus, Esc reset, and optimistic state rollback toasts.',
+    stack: ['React', 'Framer Motion', 'Keyboard A11y', 'Optimistic UI', 'Tailwind CSS'],
   },
 ];
