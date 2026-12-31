@@ -1,7 +1,7 @@
 export const projects = [
   {
     slug: 'stress-tester',
-    title: 'Worst-Case Stress Tester — SaaS Billing & Seat Flow',
+    title: 'Worst-Case Stress Tester: SaaS Billing & Seat Flow',
     category: 'Design Engineering',
     role: 'Design Engineer',
     timeline: 'Dec 2026',
@@ -24,7 +24,7 @@ export const projects = [
   },
   {
     slug: 'command-dock',
-    title: 'CommandDock — Keyboard-First Workspace & Hold ⌘',
+    title: 'CommandDock: Keyboard-First Workspace & Hold ⌘',
     category: 'Design Engineering',
     role: 'Design Engineer',
     timeline: 'Dec 2026',
@@ -38,7 +38,7 @@ export const projects = [
       { label: 'Mutations', value: 'Optimistic + Rollback' },
     ],
     problem:
-      'Generic UI kits rely on mouse-only clicking, flicker on quick ⌘C/⌘V presses, or animate keyboard shortcuts—making power-user workflows feel sluggish.',
+      'Generic UI kits rely on mouse-only clicking, flicker on quick ⌘C/⌘V presses, or animate keyboard shortcuts, making power-user workflows feel sluggish.',
     growthStrategy:
       'Designed a 300ms Hold-⌘/Alt threshold to reveal ⌘1–⌘6 badges without flicker, paired with 0ms instant switching and a Simulate Failure toggle to prove rollback resilience.',
     engineering:
