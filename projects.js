@@ -1,134 +1,48 @@
 export const projects = [
   {
-    slug: 'ai-lead-triage',
-    title: 'AI Lead-Routing & Email Triage Workflow',
-    category: 'AI Operations & Automation',
-    role: 'AI Automation Specialist',
-    timeline: 'Dec 2026',
-    liveUrl: '/demos/ai-triage',
-    githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Automated no-code pipeline connecting Gmail, LLM classification, and Notion/WhatsApp to route inbound leads in <60 seconds.',
-    metrics: [
-      { label: 'Tools', value: 'Make.com / n8n' },
-      { label: 'Response', value: '<60s Automated' },
-      { label: 'Manual Work', value: '-85% Reduced' },
-    ],
-    problem:
-      'Operations and sales teams waste hours manually reading inbound emails, classifying lead intent, and copying data into spreadsheets or CRMs.',
-    growthStrategy:
-      'Designed an automated triage workflow: Inbound Email -> LLM Intent Classifier (JSON output) -> Instant Notion CRM log + WhatsApp/Slack alert for high-priority leads.',
-    engineering:
-      'Built using visual workflow nodes, structured prompt templates with strict JSON output schemas, and webhook triggers.',
-    stack: ['Make.com', 'n8n', 'Prompt Engineering', 'JSON', 'Webhooks'],
-  },
-  {
-    slug: 'pulse-ui',
-    title: 'PulseUI — Design System & Cmd+K',
+    slug: 'stress-tester',
+    title: 'Worst-Case Stress Tester — SaaS Billing & Seat Flow',
     category: 'Design Engineering',
     role: 'Design Engineer',
-    timeline: 'Nov 2026',
-    liveUrl: '/demos/pulse-ui',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/stress-tester',
     githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Interactive React + Tailwind component playground with a working Cmd+K palette, live token switcher, and copyable code.',
+    tagline:
+      '1-click stress-testable SaaS billing & seat UI proving CLS=0 skeleton parity, 80-char overflow containment, Slow 3G loading, empty states, and 500 error recovery.',
     metrics: [
-      { label: 'Shortcut', value: 'Cmd+K Palette' },
-      { label: 'Stack', value: 'React + Motion' },
-      { label: 'Focus', value: 'Design Tokens' },
+      { label: 'Layout Shift', value: 'CLS = 0.000' },
+      { label: 'Edge Cases', value: '5 / 5 Stress Modes' },
+      { label: 'Containment', value: 'min-w-0 Truncation' },
     ],
     problem:
-      'Static Figma style guides go stale the moment developers start coding. Teams need a single source of truth where tokens and interactions are testable live.',
+      'Most frontend & AI-generated UIs only demo the happy path and break on 80-character unbroken names, slow networks, empty states, or 500 API errors.',
     growthStrategy:
-      'Built an interactive playground where stakeholders and engineers can test accent tokens, spring physics, and copy production-ready React snippets in 1 click.',
+      'Built an embedded 1-click Stress Test Bar at the top of the flow so reviewers can immediately verify Happy Path, Overflow, Slow 3G, Empty State, and 500 Error + Retry.',
     engineering:
-      'Engineered with React hooks for keyboard listeners (Cmd+K / Esc), Framer Motion layout springs, and dynamic CSS token injection.',
-    stack: ['React', 'Tailwind CSS', 'Framer Motion', 'Design Tokens', 'Figma'],
+      'Engineered in React + Framer Motion with exact 64px skeleton row parity (CLS=0), CSS Flex/Grid min-w-0 truncation, tabular-nums billing math, and an inline 3-fix Engineering Spec drawer.',
+    stack: ['React', 'Framer Motion', 'Tailwind CSS', 'CLS=0', 'Error Recovery'],
   },
   {
-    slug: 'estatelead',
-    title: 'EstateLead v2 — SaaS & ROI Engine',
-    category: 'Growth & Product System',
-    role: 'Design Engineer & Growth Designer',
-    timeline: 'Sep 2026',
-    liveUrl: '/demos/estatelead-v2',
+    slug: 'command-dock',
+    title: 'CommandDock — Keyboard-First Workspace & Hold ⌘',
+    category: 'Design Engineering',
+    role: 'Design Engineer',
+    timeline: 'Dec 2026',
+    liveUrl: '/demos/command-dock',
     githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'High-converting SaaS landing system engineered to turn slow real-estate lead response into <60s WhatsApp & audit bookings.',
+    tagline:
+      'Keyboard-first command dock featuring a 300ms Hold-⌘ shortcut overlay, 0ms instant key execution, and optimistic Pin/Archive mutations with automatic failure rollback.',
     metrics: [
-      { label: 'Core Hook', value: '<60s Response' },
-      { label: 'Stack', value: 'Figma + HTML/CSS/JS' },
-      { label: 'Conversion Path', value: 'Audit + WhatsApp' },
+      { label: 'Hold Threshold', value: '300ms Anti-Flicker' },
+      { label: 'Key Execution', value: '0ms Instant' },
+      { label: 'Mutations', value: 'Optimistic + Rollback' },
     ],
     problem:
-      'Small and mid-sized real estate agencies lose 40%+ of inbound property leads because follow-ups take hours. Generic agency sites bury the value proposition under buzzwords.',
+      'Generic UI kits rely on mouse-only clicking, flicker on quick ⌘C/⌘V presses, or animate keyboard shortcuts—making power-user workflows feel sluggish.',
     growthStrategy:
-      'Structured the page around pain-agitation copy ("Stop Losing Property Deals Due to Slow Response"), a clear <60-second speed-to-lead promise, and dual low-friction CTAs (Book Free System Audit + direct WhatsApp trigger).',
+      'Designed a 300ms Hold-⌘/Alt threshold to reveal ⌘1–⌘6 badges without flicker, paired with 0ms instant switching and a Simulate Failure toggle to prove rollback resilience.',
     engineering:
-      'Designed a modular component system in Figma and hand-coded the responsive layout using semantic HTML5, CSS Grid/Flexbox, and vanilla JavaScript—deployed as a lightweight static build on Netlify with zero framework bloat.',
-    stack: ['Figma', 'HTML5', 'CSS3', 'JavaScript', 'Conversion UX', 'Netlify'],
-  },
-  {
-    slug: 'zepto-teardown',
-    title: 'Zepto Micro-UX & Retention Teardown',
-    category: 'Growth Design Case Study',
-    role: 'Growth Designer',
-    timeline: 'Aug 2026',
-    liveUrl: '/demos/zepto-ux',
-    githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Deconstructing 4 subtle micro-UX triggers inside Zepto that drive impulse cart additions and repeat ordering.',
-    metrics: [
-      { label: 'Focus', value: 'Retention & AOV' },
-      { label: 'Triggers', value: '4 Micro-UX Patterns' },
-      { label: 'Format', value: 'Visual Carousel' },
-    ],
-    problem:
-      'Quick-commerce apps compete on 10-minute delivery, which is a logistics commodity. Retaining users without burning cash on endless discounts requires product-led behavioral loops.',
-    growthStrategy:
-      'Analyzed Zepto’s checkout and home feed: (1) Loss-aversion free-delivery progress bar, (2) Zero-search 1-tap reordering, (3) Hyper-local time scarcity, and (4) Conversational push notifications.',
-    engineering:
-      'Designed a 5-slide editorial breakdown and published it as a LinkedIn document carousel to demonstrate product-led growth thinking.',
-    stack: ['Growth UX', 'Behavioral Psychology', 'Figma', 'Product Teardown'],
-  },
-  {
-    slug: 'webmitra',
-    title: 'WebMitra Agency System',
-    category: 'Design System & Frontend',
-    role: 'Product Designer & Frontend',
-    timeline: '2026',
-    liveUrl: 'https://webmitrauiux.netlify.app/',
-    githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Editorial digital agency website built with a reusable component system and multi-breakpoint responsive layout.',
-    metrics: [
-      { label: 'Target', value: '30+ Local SMBs' },
-      { label: 'Architecture', value: 'Component-Based' },
-      { label: 'Deployment', value: 'Netlify CDN' },
-    ],
-    problem:
-      'Local Indian businesses often hesitate to hire digital agencies because agency websites feel cluttered, slow, or overly technical.',
-    growthStrategy:
-      'Positioned the hero around clear social proof ("30+ local businesses served across India") and simplified service tiers for fast decision-making.',
-    engineering:
-      'Built a consistent token-driven UI system in Figma and translated it into responsive, multi-breakpoint frontend code.',
-    stack: ['Figma', 'Design Systems', 'HTML5', 'CSS3', 'JavaScript'],
-  },
-  {
-    slug: 'sweetshop',
-    title: 'Shree Mahalaxmi Sweets',
-    category: 'Local Commerce UX',
-    role: 'UI/UX & Frontend',
-    timeline: '2026',
-    liveUrl: 'https://sweetshopuiux.netlify.app/',
-    githubUrl: 'https://github.com/rachettisamarth3281',
-    tagline: 'Mobile-first catalog and direct WhatsApp ordering flow for a heritage local business in Solapur.',
-    metrics: [
-      { label: 'Ordering', value: '1-Tap WhatsApp' },
-      { label: 'Layout', value: 'Mobile-First' },
-      { label: 'Build', value: 'Zero-Dependency' },
-    ],
-    problem:
-      'Traditional local sweet shops lose online orders when forced into complex e-commerce checkouts or high-commission delivery apps.',
-    growthStrategy:
-      'Replaced a multi-step cart with a warm, visual catalog and floating "Order on WhatsApp" CTAs—matching how local customers actually buy.',
-    engineering:
-      'Hand-coded responsive product cards and mobile-first breakpoints deployed on Netlify.',
-    stack: ['Mobile-First UI', 'WhatsApp Funnel', 'HTML5', 'CSS3', 'JavaScript'],
+      'Built in React + Framer Motion with global keyboard listeners, / and ⌘K search focus, Esc reset, and optimistic state rollback toasts.',
+    stack: ['React', 'Framer Motion', 'Keyboard A11y', 'Optimistic UI', 'Tailwind CSS'],
   },
 ];
