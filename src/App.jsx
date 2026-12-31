@@ -6,6 +6,8 @@ import PulseUIDemo from './pages/PulseUIDemo';
 import EstateLeadDemo from './pages/EstateLeadDemo';
 import ZeptoDemo from './pages/ZeptoDemo';
 import AiTriageDemo from './pages/AiTriageDemo';
+import StressTesterDemo from './pages/StressTesterDemo';
+import CommandDockDemo from './pages/CommandDockDemo';
 
 export default function App() {
   return (
@@ -36,6 +38,8 @@ export default function App() {
             <Route path="/demos/estatelead-v2" element={<EstateLeadDemo />} />
             <Route path="/demos/zepto-ux" element={<ZeptoDemo />} />
             <Route path="/demos/ai-triage" element={<AiTriageDemo />} />
+            <Route path="/demos/stress-tester" element={<StressTesterDemo />} />
+            <Route path="/demos/command-dock" element={<CommandDockDemo />} />
           </Routes>
         </div>
 
