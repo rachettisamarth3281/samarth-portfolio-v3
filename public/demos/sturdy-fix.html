@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sturdy — Unblocked Workflow Sandbox</title>
+  <style>
+    :root { --bg:#f7f5f0; --ink:#141311; --muted:#68635a; --line:#dad4c8; --accent:#1f6f4a; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:ui-sans-serif,system-ui,sans-serif; background:var(--bg); color:var(--ink); min-height:100vh; display:grid; place-items:center; padding:24px; }
+    .card { width:100%; max-width:720px; background:#fff; border:1.5px solid var(--ink); box-shadow:6px 6px 0 var(--ink); }
+    .top { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; border-bottom:1.5px solid var(--ink); }
+    .tag { font-family:ui-monospace,monospace; font-size:11px; color:var(--accent); font-weight:700; text-transform:uppercase; }
+    .body { padding:22px 20px; }
+    h1 { font-size:22px; font-weight:800; letter-spacing:-0.02em; }
+    p { font-size:13px; color:var(--muted); margin-top:4px; }
+    .canvas { margin-top:16px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:10px; padding:16px; border:1px dashed var(--line); background:#fbfaf7; }
+    .node { border:1.5px solid var(--ink); background:#fff; padding:12px; cursor:pointer; }
+    .node.active { border-color:var(--accent); background:#f1f9f4; }
+    .node-title { font-family:ui-monospace,monospace; font-size:11px; color:var(--muted); }
+    .node-name { font-size:14px; font-weight:700; margin-top:2px; }
+    .run { margin-top:14px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .btn { border:1.5px solid var(--ink); background:var(--ink); color:#fff; padding:8px 14px; font-family:ui-monospace,monospace; font-size:12px; cursor:pointer; }
+    .log { font-family:ui-monospace,monospace; font-size:12px; color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <span class="tag">Sturdy · Zero-Gate Sandbox Fix</span>
+      <span style="font-family:ui-monospace,monospace;font-size:11px;color:var(--muted);">No card required</span>
+    </header>
+    <div class="body">
+      <h1>Try a live workflow before signing up</h1>
+      <p>Removed the hero hill overlay and payment wall so visitors can test Trigger → Action immediately.</p>
+      <div class="canvas">
+        <div class="node active" id="n1">
+          <div class="node-title">TRIGGER</div>
+          <div class="node-name">New Stripe Payment</div>
+        </div>
+        <span style="font-family:ui-monospace,monospace;">→</span>
+        <div class="node" id="n2">
+          <div class="node-title">ACTION</div>
+          <div class="node-name">Send Slack Receipt</div>
+        </div>
+      </div>
+      <div class="run">
+        <span class="log" id="log">Ready to test.</span>
+        <button class="btn" id="runBtn">Run Test Workflow ▶</button>
+      </div>
+    </div>
+  </main>
+  <script>
+    document.getElementById('runBtn').onclick = () => {
+      const log = document.getElementById('log');
+      log.textContent = 'Running Trigger → Action...';
+      setTimeout(() => {
+        document.getElementById('n2').classList.add('active');
+        log.textContent = '✓ Executed in 180ms (Slack receipt sent)';
+      }, 450);
+    };
+  </script>
+</body>
+</html>
