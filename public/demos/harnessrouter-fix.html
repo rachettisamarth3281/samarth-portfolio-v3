@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HarnessRouter — Unauthenticated API Playground</title>
+  <style>
+    :root { --bg:#0d0e11; --ink:#f5f5f7; --muted:#9ca3af; --line:#27272a; --accent:#ff4f38; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:ui-sans-serif,system-ui,sans-serif; background:var(--bg); color:var(--ink); min-height:100vh; display:grid; place-items:center; padding:24px; }
+    .card { width:100%; max-width:700px; background:#14151a; border:1px solid var(--line); padding:22px; }
+    .top { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:12px; }
+    .tag { font-family:ui-monospace,monospace; font-size:11px; color:var(--accent); text-transform:uppercase; font-weight:700; }
+    .badge { font-family:ui-monospace,monospace; font-size:11px; border:1px solid var(--line); padding:3px 8px; color:var(--muted); }
+    h1 { font-size:20px; font-weight:800; margin-top:14px; }
+    p { font-size:13px; color:var(--muted); margin-top:4px; }
+    .bar { margin-top:14px; display:flex; gap:8px; }
+    .btn { border:1px solid var(--line); background:#1d1f26; color:#fff; padding:7px 12px; font-family:ui-monospace,monospace; font-size:11px; cursor:pointer; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); font-weight:700; }
+    pre { margin-top:14px; padding:14px; background:#090a0d; border:1px solid var(--line); font-family:ui-monospace,monospace; font-size:12px; color:#d1d5db; overflow-x:auto; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="top">
+      <span class="tag">HarnessRouter · Instant Trace Playground</span>
+      <span class="badge">Backed by Y Combinator</span>
+    </div>
+    <h1>Test routing &amp; latency before signing in</h1>
+    <p>Replaces the cold login wall on "Try it now" with a live unauthenticated trace preview.</p>
+    <div class="bar">
+      <button class="btn primary" id="sendBtn">Send Sample Route ▶</button>
+    </div>
+    <pre id="out">{ "status": "ready", "hint": "Click Send Sample Route to preview trace" }</pre>
+  </main>
+  <script>
+    document.getElementById('sendBtn').onclick = () => {
+      document.getElementById('out').textContent = JSON.stringify({
+        route: "gpt-4o-mini -> claude-3-5-haiku (fallback)",
+        latency_ms: 142,
+        cost_usd: 0.0004,
+        status: "200 OK"
+      }, null, 2);
+    };
+  </script>
+</body>
+</html>
